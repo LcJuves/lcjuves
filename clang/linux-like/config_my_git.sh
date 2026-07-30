@@ -15,7 +15,8 @@ if [ -n "$(command -v git)" ]; then
         git config --global core.eol lf &&
         git config --global core.autocrlf false &&
         git config --global core.safecrlf true &&
-        git config --global core.symlinks true
+        git config --global core.symlinks true &&
+        git config --global core.longpaths true
 fi
 
 rm -rf ~/.ssh/id_* >/dev/null 2>&1
